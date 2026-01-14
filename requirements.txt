@@ -1,0 +1,18 @@
+#python libraries used (use pip install -r requirements.txt to let work the project) :
+
+# Pythons
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.3
+
+# Visualization (EDA & analysis)
+matplotlib>=3.7
+seaborn>=0.12
+
+# Model persistence
+joblib>=1.3
+
+# Jupyter (notebooks)
+jupyter>=1.0
+ipykernel>=6.25
+
